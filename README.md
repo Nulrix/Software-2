@@ -16,3 +16,34 @@ Completed assignments:
 **Total 10p**
 
 ---
+### JS module 3
+
+[My JS module 3 folder at users.metropolia.fi](https://users.metropolia.fi/~taeqy/js_module_3/)
+
+Completed assignments:
+
+- Task 1: 2 p
+- Task 2: 2 p
+- Task 3: 2 p
+- Task 4: 2 p
+- Task 5: 2 p
+
+**Total 10p**
+
+---
+
+### JS module 4
+
+[My JS module 4 folder at users.metropolia.fi](https://users.metropolia.fi/~taeqy/js_module_4/)
+
+Completed assignments:
+
+- Task 1: 2 p
+- Task 2: 2 p
+- Task 3: 2 p
+- Task 4: 2 p
+- Task 7: 2 p
+
+**Total 10p**
+
+---
