@@ -47,6 +47,19 @@ Completed assignments:
 **Total 10p**
 
 ---
+### Python Flask server
+
+[My Flask folder on GitHub](https://github.com/USERNAME/REPO/tree/main/python_flask)
+
+Completed assignments:
+
+- Task 2: 10 p
+
+**Total 10p**
+
+Task 2 also has the optional `/words` endpoint.
+
+---
 ### JS module 5
 
 [My JS module 5 folder at users.metropolia.fi](https://users.metropolia.fi/~taeqy/js_module_5/)
