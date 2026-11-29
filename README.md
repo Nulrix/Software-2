@@ -47,3 +47,17 @@ Completed assignments:
 **Total 10p**
 
 ---
+### JS module 5
+
+[My JS module 5 folder at users.metropolia.fi](https://users.metropolia.fi/~taeqy/js_module_5/)
+
+Completed assignments:
+
+- Task 1: 2 p
+- Task 2: 3 p
+- Task 3: 7 p
+- Task 4: 2 p
+
+**Total 14p**
+
+---
