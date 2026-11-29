@@ -1,0 +1,23 @@
+{
+  "hello": "hei",
+  "goodbye": "näkemiin",
+  "computer": "tietokone",
+  "school": "koulu",
+  "teacher": "opettaja",
+  "student": "opiskelija",
+  "friend": "ystävä",
+  "dog": "koira",
+  "cat": "kissa",
+  "house": "talo",
+  "car": "auto",
+  "phone": "puhelin",
+  "window": "ikkuna",
+  "door": "ovi",
+  "water": "vesi",
+  "coffee": "kahvi",
+  "bread": "leipä",
+  "summer": "kesä",
+  "winter": "talvi",
+  "snow": "lumi",
+  "night": "yö"
+}
