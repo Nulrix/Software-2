@@ -49,7 +49,7 @@ Completed assignments:
 ---
 ### Python Flask server
 
-[My Flask folder on GitHub](https://github.com/USERNAME/REPO/tree/main/python_flask)
+[My Flask folder at users.metropolia.fi](https://users.metropolia.fi/~taeqy/python_flask/)
 
 Completed assignments:
 
